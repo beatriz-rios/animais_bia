@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 9 dom</title>
+    <link rel="stylesheet" href="_css/style.css">
+</head>
+
+<body>
+
+    <h1>Visualize seu animal favorito!</h1>
+    <button id="botao1" onclick="cat()">Visualizar Gato</button>
+    <button id="botao2" onclick="dog()">Visualizar Cachorro</button>
+    <button id="botao3" onclick="bird()">Visualizar Pássaro</button>
+
+
+    <div class="image-container">
+        <p id="images"></p>
+    </div>
+
+
+
+    <script>
+        function cat() {
+            document.getElementById("images").innerHTML = "<img src='_images/gato.jpg'/>";
+      
+        }
+         function dog() {
+            document.getElementById("images").innerHTML = "<img src='_images/cachorro.jpg'/>";
+      
+        }
+         function bird() {
+            document.getElementById("images").innerHTML = "<img src='_images/passaro.jpg'/>";
+      
+        }
+    </script>
+</body>
+
+</html>
